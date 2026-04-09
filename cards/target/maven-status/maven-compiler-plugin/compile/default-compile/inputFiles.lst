@@ -1,0 +1,17 @@
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\audit\AuditAwareImpl.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\CardsApplication.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\constants\CardsConstants.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\controller\CardsController.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\dto\CardsContactInfoDto.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\dto\CardsDto.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\dto\ErrorResponseDto.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\dto\ResponseDto.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\entity\BaseEntity.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\entity\Cards.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\exception\CardAlreadyExistsException.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\exception\GlobalExceptionHandler.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\exception\ResourceNotFoundException.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\mapper\CardsMapper.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\repository\CardsRepository.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\service\ICardsService.java
+C:\Users\andre\Desktop\EazyBites\section8\cards\src\main\java\com\eazybites\cards\service\impl\CardsServiceImpl.java

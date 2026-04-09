@@ -1,0 +1,3 @@
+To see the documentation generated with openapi after starting the application enter
+localhost:8080/swagger-ui/index.html
+into the web browser

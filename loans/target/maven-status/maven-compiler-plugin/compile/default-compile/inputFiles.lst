@@ -1,0 +1,17 @@
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\audit\AuditAwareImpl.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\constants\LoansConstants.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\controller\LoansController.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\dto\ErrorResponseDto.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\dto\LoansContactInfoDto.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\dto\LoansDto.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\dto\ResponseDto.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\entity\BaseEntity.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\entity\Loans.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\exception\GlobalExceptionHandler.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\exception\LoanAlreadyExistsException.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\exception\ResourceNotFoundException.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\LoansApplication.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\mapper\LoansMapper.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\repository\LoansRepository.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\service\ILoansService.java
+C:\Users\andre\Desktop\EazyBites\section8\loans\src\main\java\com\eazybites\loans\service\impl\LoansServiceImpl.java
